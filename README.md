@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ashir 👋
 
-<!--
-**muhammadashirdev-svg/muhammadashirdev-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Python Automation Developer focused on building practical solutions that save time and reduce repetitive work.
 
-Here are some ideas to get you started:
+### What I do
+- Python automation
+- Excel and CSV automation
+- Data cleaning and processing
+- File management automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+- Python
+- Pandas
+- NumPy
+- Git and GitHub
+
+### My goal
+To build useful automation tools that solve real-world problems and help businesses work more efficiently.
+
